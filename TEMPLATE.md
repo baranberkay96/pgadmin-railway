@@ -1,10 +1,10 @@
-# pgAdmin 4 v9.19 with PostgreSQL 18: Railway template spec
+# pgAdmin 4 with PostgreSQL 18: Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **pgAdmin 4 v9.19 with PostgreSQL 18** |
+| Name | **pgAdmin 4 with PostgreSQL 18** |
 | Description | PostgreSQL admin web UI with login, plus a ready Postgres 18 database. (70 chars) |
 | Category | Storage |
 | Tags | pgadmin, postgresql, postgres, database, admin, gui, sql |

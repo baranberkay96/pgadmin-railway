@@ -1,5 +1,5 @@
 {
-  "name": "pgAdmin 4 v9.19 with PostgreSQL 18",
+  "name": "pgAdmin 4 with PostgreSQL 18",
   "description": "PostgreSQL admin web UI with login, plus a ready Postgres 18 database.",
   "category": "Storage",
   "tags": [
@@ -192,5 +192,6 @@
         }
       }
     }
-  }
+  },
+  "idSeed": "pgAdmin 4 v9.19 with PostgreSQL 18"
 }
